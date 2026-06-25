@@ -3,7 +3,7 @@ import CodeEditor from "./components/CodeEditor";
 import ScoreDashboard from "./components/ScoreDashboard";
 import { runCodeAnalysis } from "./agents/orchestrator";
 import DiffViewer from "./components/DiffViewer";
-import AgentTimeline from "./components/Agenttimeline";
+import AgentTimeline from "./components/AgentTimeline";
 
 export default function App() {
   const [loading, setLoading] = useState(false);
